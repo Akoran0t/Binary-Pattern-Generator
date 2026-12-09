@@ -5,7 +5,7 @@ using namespace std;
 
 int main()
 {
-    int byte[] = {128,64,32,16,8,4,2,1};
+    int bits[] = {64,32,16,8,4,2,1};
     int num[3] = {20,54,119};
 
     size_t length = sizeof(byte) / sizeof(byte[0]);
@@ -14,13 +14,13 @@ int main()
     {
         for(int j = 0; j < length; j++)
         {
-            if(num[i] < byte[j] or num[i] == 0)
+            if(num[i] < bits[j] or num[i] == 0)
             {
                 cout << "0";
             }
-            else if(num[i] >= byte[j])
+            else if(num[i] >= bits[j])
             {
-                num[i] -= byte[j];
+                num[i] -= bits[j];
                 cout << "1";
             }
         }
